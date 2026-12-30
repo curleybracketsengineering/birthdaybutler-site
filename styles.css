@@ -221,6 +221,8 @@ h1 em { color: var(--plum); font-weight: 400; }
 .support-card { margin-top: 28px; padding: 26px 30px; border: 1px solid var(--line); background: #fffdf8; }
 .support-card h2 { margin-top: 0; }
 .support-email { overflow-wrap: anywhere; font-weight: 750; }
+.support-action { display: inline-flex; gap: 8px; align-items: center; padding: 10px 15px; border-radius: 5px; background: var(--plum); color: white !important; font-weight: 700; text-decoration: none; }
+.support-action:hover { background: var(--coral); color: white; }
 .privacy-link { margin-top: 32px; }
 
 @media (max-width: 760px) {
